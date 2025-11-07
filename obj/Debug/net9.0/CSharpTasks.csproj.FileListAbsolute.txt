@@ -1,0 +1,14 @@
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/bin/Debug/net9.0/CSharpTasks
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/bin/Debug/net9.0/CSharpTasks.deps.json
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/bin/Debug/net9.0/CSharpTasks.runtimeconfig.json
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/bin/Debug/net9.0/CSharpTasks.dll
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/bin/Debug/net9.0/CSharpTasks.pdb
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.AssemblyInfoInputs.cache
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.AssemblyInfo.cs
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.csproj.CoreCompileInputs.cache
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.dll
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/refint/CSharpTasks.dll
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.pdb
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/CSharpTasks.genruntimeconfig.cache
+/Users/sumitadhikari/RiderProjects/workshop2/CSharpTasks/obj/Debug/net9.0/ref/CSharpTasks.dll
