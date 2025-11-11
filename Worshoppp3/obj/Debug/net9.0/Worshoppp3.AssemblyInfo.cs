@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Worshoppp3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+789ad0d7afd688c1a06812806ccc80ae51e12d6a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Worshoppp3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Worshoppp3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
