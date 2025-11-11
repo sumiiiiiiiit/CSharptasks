@@ -1,0 +1,14 @@
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/bin/Debug/net9.0/Worshoppp3
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/bin/Debug/net9.0/Worshoppp3.deps.json
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/bin/Debug/net9.0/Worshoppp3.runtimeconfig.json
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/bin/Debug/net9.0/Worshoppp3.dll
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/bin/Debug/net9.0/Worshoppp3.pdb
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.AssemblyInfoInputs.cache
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.AssemblyInfo.cs
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.csproj.CoreCompileInputs.cache
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.dll
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/refint/Worshoppp3.dll
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.pdb
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/Worshoppp3.genruntimeconfig.cache
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Worshoppp3/obj/Debug/net9.0/ref/Worshoppp3.dll
