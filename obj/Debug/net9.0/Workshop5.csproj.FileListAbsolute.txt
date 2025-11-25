@@ -1,0 +1,15 @@
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/bin/Debug/net9.0/Workshop5
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/bin/Debug/net9.0/Workshop5.deps.json
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/bin/Debug/net9.0/Workshop5.runtimeconfig.json
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/bin/Debug/net9.0/Workshop5.dll
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/bin/Debug/net9.0/Workshop5.pdb
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.AssemblyInfoInputs.cache
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.AssemblyInfo.cs
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.csproj.CoreCompileInputs.cache
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.sourcelink.json
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.dll
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/refint/Workshop5.dll
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.pdb
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/Workshop5.genruntimeconfig.cache
+/Users/sumitadhikari/RiderProjects/ConsoleApp4/Workshop5/obj/Debug/net9.0/ref/Workshop5.dll
