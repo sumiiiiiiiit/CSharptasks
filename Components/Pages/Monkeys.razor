@@ -1,0 +1,63 @@
+@page "/monkeys"
+
+<h2>Monkey List</h2>
+
+@if (monkeys == null || monkeys.Count == 0)
+{
+    <p>No monkeys found</p>
+}
+else
+{
+    <div style="display:flex; flex-direction:column; gap:20px; padding:10px;">
+        @foreach (var m in monkeys)
+        {
+            <div style="
+                        display:flex;
+                        flex-direction:column;
+                        border:1px solid #ccc;
+                        padding:15px;
+                        border-radius:10px;
+                        max-width:300px;
+                        background:#fafafa;">
+
+                <img src="@m.Image"
+                     alt="@m.Name"
+                     style="width:100%; border-radius:10px; margin-bottom:10px;" />
+
+                <h3 style="margin:5px 0;">@m.Name</h3>
+                <p style="margin:0;"><strong>Location:</strong> @m.Location</p>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    public class Monkey
+    {
+        public string Name { get; set; }
+        public string Location { get; set; }
+        public string Image { get; set; }
+    }
+
+    List<Monkey> monkeys = new()
+    {
+        new Monkey
+        {
+            Name = "Baboon",
+            Location = "Africa & Asia",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/baboon.jpg"
+        },
+        new Monkey
+        {
+            Name = "Capuchin Monkey",
+            Location = "Central & South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/capuchin.jpg"
+        },
+        new Monkey
+        {
+            Name = "Blue Monkey",
+            Location = "Central and East Africa",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/bluemonkey.jpg"
+        }
+    };
+}
